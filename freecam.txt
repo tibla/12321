@@ -1,0 +1,3 @@
+triggerEvent("ShowSuccess", root, "Тест уведомления")
+triggerEvent("ShowError", root, "Тест уведомления")
+triggerEvent("ShowWarning", root, "Тест уведомления")
